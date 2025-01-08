@@ -4,6 +4,12 @@ File of code here: [Praximedes.py](https://github.com/tapiaer22/Praximedes/blob/
 
 > Note: This code requires you to import the files Spotify_Controller.py and LED_Source.py
 
+<br><br><br>
+
+
+
+
+
 ### Initialization
 ```python
 prax = Praximedes(logs=True, print_speech=True, confirmation_message="Hell yeah boss...")   # Initializae class with default settings
@@ -12,6 +18,11 @@ Parameters:
 - `logs`: output logs on a file (optional)
 - `print_speech`: print what is being spoken by the PC to the console (optional)
 - `confirmation_message`: message for PC to say after executing a method. You can personalize this (optional)
+
+<br><br><br>
+
+
+
 
 ### Methods
 
@@ -104,6 +115,13 @@ asyncio.run(prax.engage_chillmode())
 
 <br><br><br>
   
+
+
+
+
+
+
+
 
 ### Examples
 
